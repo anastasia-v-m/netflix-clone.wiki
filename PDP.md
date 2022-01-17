@@ -12,7 +12,7 @@
 
 
 ### React Router
-
+- [React Router v5](https://v5.reactrouter.com/web/guides/quick-start)
 
 ### TypeScript
 - [Перевод официальной документации Typescript на русский.](http://typescript-lang.ru/docs/)
@@ -25,3 +25,5 @@
 - [Prettier Doc](https://prettier.io/docs/en/configuration.html)
 
 ### Git
+- [github useful info](https://www.pluralsight.com/guides/setting-up-a-react-project-from-github)
+- [Git | feature branch workflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/feature-branch-workflow)
