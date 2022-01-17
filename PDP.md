@@ -1,4 +1,8 @@
 ### React
+- [ReactJS | RU](https://ru.reactjs.org/);
+- [Введение в хуки](https://ru.reactjs.org/docs/hooks-intro.html);
+- [Tutorial - Learn ReactJS](https://learn-reactjs.ru/home);
+- [Начало работы с React](https://developer.mozilla.org/ru/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started);
 
 ### React Router
 
